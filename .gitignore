@@ -1,0 +1,30 @@
+### Target/Build Folders ###
+target/
+*.egg-info/
+
+### IDE Specific Files ###
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+bin/
+
+### Logs and Temp Files ###
+*.log
+logs/
+temp/
+tmp/
+
+### OS Specific Files ###
+.DS_Store
+Thumbs.db
+
+### Crash logs and heap dumps ###
+*.hprof
+
+### Help / Documentation ###
+.mvn/wrapper/maven-wrapper.properties
